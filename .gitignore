@@ -1,0 +1,35 @@
+# Build artifacts
+build/
+*.user
+*.suo
+*.vcxproj
+*.vcxproj.filters
+*.sln
+
+# CMake generated files
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+
+# Output files
+*.csv
+*.log
+
+# IDE files
+.vs/
+.vscode/
+*.code-workspace
+
+# Windows binaries
+*.dll
+*.exe
+*.lib
+*.exp
+*.pdb
+*.ilk
+
+# Backup files
+*~
+*.bak
+*.swp
